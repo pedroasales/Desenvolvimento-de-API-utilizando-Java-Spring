@@ -1,0 +1,23 @@
+# Build Maven (NÃO subir — o JAR pesa ~53MB)
+target/
+*.jar
+*.war
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Config local com senha do banco
+src/main/resources/application.properties
